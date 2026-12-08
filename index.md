@@ -275,13 +275,12 @@ address.
             {% endcomment %}
             <p id="requirements">
             {% if online == "false" %}
-                Participants must bring a laptop with a
-                Mac, Linux, or Windows operating system (not a tablet, Chromebook, etc.) that they have administrative privileges on.
+                Deelnemers moeten een laptop meenemen met een Mac, Linux, of Windows operating system (geen tablet, Chromebook, etc.) met een Software Center of administratieve rechten.
             {% else %}
                 Participants must have access to a computer with a
                 Mac, Linux, or Windows operating system (not a tablet, Chromebook, etc.) that they have administrative privileges on.
             {% endif %}
-            They should have a few specific software packages installed (listed <a href="#setup">below</a>).
+            Zorg ervoor dat je vooraf aan de workshop de setup hebt voltooid (zie <a href="#setup">hieronder</a>).
             </p>
         </dd>  
     </div>
@@ -307,12 +306,7 @@ address.
             </p>
             <p>
             We are dedicated to providing a positive and accessible learning environment for all. 
-            We do not require participants to provide documentation of disabilities or disclose any unnecessary personal information. 
-            However, we do want to help create an inclusive, accessible experience for all participants. 
-            We encourage you to share any information that would be helpful to make your Carpentries experience accessible.
-            To request accessibility support for this workshop, please fill out the 
-            <a href="https://carpentries.typeform.com/to/B2OSYaD0">accessibility support request form</a>.
-            If you have questions or need assistance with the accessibility support form please <a href="mailto:team@carpentries.org">email us</a>.
+        
             </p>
             <p>
             <a href="https://glosario.carpentries.org/">Glosario</a> is a multilingual glossary for computing and data science terms.
@@ -322,19 +316,7 @@ address.
         </dd>
     </div>
     <div class="row">
-        <dt class="col-sm-2 col-md-2 py-2 px-3 bg-body-light text-body-secondary fw-bold">Workshop Recordings</dt>
-        <dd class="col py-2 px-3 mx-0 mb-0">
-            {% comment %}
-            WORKSHOP RECORDINGS
-
-            Modify or remove the block below if you plan to record the workshop.
-            {% endcomment %}
-            <p id="recordings">
-            Carpentries workshops are designed to be interactive rather than lecture-based, with lessons that build upon one another.
-            To foster a positive online learning environment, we strongly recommend that participants join in real time.
-            As a result, workshop recordings are not recommended and may not be available to learners.
-            </p>
-        </dd>
+        
     </div>
     <div class="row">
         <dt class="col-sm-2 col-md-2 py-2 px-3 bg-body-light text-body-secondary fw-bold">Contact</dt>
